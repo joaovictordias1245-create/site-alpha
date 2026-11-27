@@ -1,0 +1,22 @@
+{
+  "redirects": [
+    {
+      "source": "/checkout.html",
+      "destination": "https://wa.me/5527998234537?text=Ol%C3%A1%21%20Tenho%20interesse%20em%20adquirir%20a%20Lista%20Alpha.%20Como%20fa%C3%A7o%20para%20comprar%3F",
+      "permanent": false
+    },
+    {
+      "source": "/checkout",
+      "destination": "https://wa.me/5527998234537?text=Ol%C3%A1%21%20Tenho%20interesse%20em%20adquirir%20a%20Lista%20Alpha.%20Como%20fa%C3%A7o%20para%20comprar%3F",
+      "permanent": false
+    },
+    {
+      "source": "/checkout/:path*",
+      "destination": "https://wa.me/5527998234537?text=Ol%C3%A1%21%20Tenho%20interesse%20em%20adquirir%20a%20Lista%20Alpha.%20Como%20fa%C3%A7o%20para%20comprar%3F",
+      "permanent": false
+    }
+  ],
+  "cleanUrls": false,
+  "trailingSlash": false,
+  "outputDirectory": "."
+}
